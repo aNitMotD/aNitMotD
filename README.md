@@ -52,7 +52,7 @@ as questions of responsibility boundaries before considering capability.
   → https://github.com/aNitMotD/structural-analysis-entry/tree/main/skill/structural-analysis
 
 - **Zero Reflect**  
-  An AI model in which I isolated my own judgment axis to test whether I could implement it under minimal conditions.
+  An experimental AI model designed to test whether my own judgment axis, isolated separately, could be implemented under minimal conditions.
 
   → https://github.com/aNitMotD/zero-reflect
 
