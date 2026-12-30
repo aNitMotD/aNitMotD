@@ -10,9 +10,14 @@ as questions of responsibility boundaries before considering capability.
 ## Main Work
 
 - **Structure-based Reasoning Core / Axis Loss**  
-  I document how systems lose track of relevant constraints, timing, or structural relationships across layers.  
-  The work examines failure boundaries, responsibility attribution, and constraints that cannot be resolved within a given scope.  
-  Systems involving large language models are one set of examples.
+  A collection of structure-based analysis artifacts focused on axis loss across layered systems.
+
+  Focus areas include:
+  - failure boundaries
+  - responsibility attribution
+  - non-remediable constraints
+
+  LLM-assisted systems are treated as one observable instance, not the defining scope.
 
   → https://github.com/aNitMotD/structure-based-reasoning-core
 
