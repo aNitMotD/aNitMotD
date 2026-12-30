@@ -47,7 +47,7 @@ as questions of responsibility boundaries before considering capability.
   → https://github.com/aNitMotD/static-pattern-generator
 
 - **Structural Analysis Skill (from Structural Analysis Entry)**  
-  An AI skill that helps guide structural analysis across domains while leaving interpretation and judgment to the user.
+  An AI skill that supports the direction of structural analysis regardless of domain.
 
   → https://github.com/aNitMotD/structural-analysis-entry/tree/main/skill/structural-analysis
 
